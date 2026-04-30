@@ -2,7 +2,7 @@ import { content } from "@/lib/content"
 
 export default function FinalCTA() {
   const c = content.finalCta
-  const calLink = "https://cal.com/quelson/demo-aria-15min"
+  const calLink = "https://cal.com/quelson-coelho-k0pykg/demo-aria"
   const ctaClass = "bg-white text-primary px-8 py-4 rounded-lg font-medium hover:bg-white/90 transition-colors inline-block mb-4"
 
   return (
